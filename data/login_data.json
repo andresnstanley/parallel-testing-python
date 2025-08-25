@@ -1,0 +1,20 @@
+[
+  {
+    "test_name": "Succesful Login",
+    "username": "tomsmith",
+    "password": "SuperSecretPassword!",
+    "expected_message": "You logged into a secure area!"
+  },
+  {
+    "test_name": "Failed Login. Wrong user",
+    "username": "invaliduser",
+    "password": "SuperSecretPassword!",
+    "expected_message": "Your username is invalid!"
+  },
+  {
+    "test_name": "Failed login. Wrong password.",
+    "username": "tomsmith",
+    "password": "passwordincorrect",
+    "expected_message": "Your username is invalid!"
+  }
+]
